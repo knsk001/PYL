@@ -33,6 +33,8 @@
       "code": "Hako[0] = random.randint(1, 100)"
     }
   ],
-  "code": "import random\nHako = [\"\"] * 10\nprint(Hako)"
+  
+  "code": "import random\nHako = [\"\"] * 10\nprint(Hako)\nfor i in range(10):\n    Hako[i]=random.randint(1,100)\nprint(Hako)"
+
 }
 
